@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>O'quvchi qo'shish</title>
+</head>
+
+<body>
+  <div class="ram">
+    <div class="ramka">
+      <h3 class="SATR">O'QUVCHI QO'SHISH</h3>
+      <div class="ram1"></div>
+      <div class="bar">
+          </button>
+        </a>
+                <a href="odamlar.html">
+          <button class="odam3">
+            <img class="rasm" src="person_add_50dp_000000_FILL1_wght600_GRAD200_opsz48.svg" alt="" c>
+          </button>
+        <a href="index.html"><button class="qoshish1">
+            <svg xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+              <path
+                d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z" />
+            </svg>
+          </button></a>>
+      <a href="statistika.html"><button class="statistika"><img class="img2"
+            src="equalizer_50dp_000000_FILL1_wght600_GRAD200_opsz48.svg"></button></a>
+</div>
+      <input type="text" class="ISM" id="ismInput" placeholder="Ism Familya">
+      <h5 class="SM">ISM FAMILYA</h5>
+      <h4 class="SNF">SINF</h4>
+
+      <button class="A8" data-sinf="8A">8A</button>
+      <button class="B8" data-sinf="8B">8B</button>
+      <button class="A9" data-sinf="9A">9A</button>
+      <button class="B9" data-sinf="9B">9B</button>
+      <button class="A10" data-sinf="10A">10A</button>
+      <button class="A11" data-sinf="11A">11A</button>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    const dastlabkiOquvchilar = [
+
+      { ism: "O'rinboyev Shaxriyor", sinf: "8A" },
+      { ism: "Komilov Asror", sinf: "8A" },
+      { ism: "Rustamov SHaxriyor", sinf: "8A" },
+      { ism: "Doʻrumboyeva Ziyoda", sinf: "8A" },
+      { ism: "Matyaqubov Koʻvonchbek", sinf: "8A" },
+      { ism: "Klichova Norxonoy", sinf: "8A" },
+      { ism: "Hudarganova Saida ", sinf: "8A" },
+      { ism: "Umarov Sayfullo", sinf: "8A" },
+      { ism: "Sheripova zarina", sinf: "8A" },
+      { ism: "Saparboyev Dilshod ", sinf: "8A" },
+      { ism: "saparboyev amirxon", sinf: "8A" },
+      { ism: "samandarova shohista", sinf: "8A" },
+      { ism: "salimboyeva hayitjon", sinf: "8A" },
+      { ism: "Ramatova bibisharif", sinf: "8A" },
+      { ism: "rajaboeva dilnura", sinf: "8A" },
+      { ism: "kuramboyeva gulasal", sinf: "8A" },
+      { ism: "maxmudova xayatgun", sinf: "8A" },
+      { ism: "motirova maftunda", sinf: "8A" },
+      { ism: "abdullayev abdulaziz", sinf: "8A" },
+  
+      { ism: "Ashirboyev navruzbek", sinf: "8B" },
+      { ism: "ashirboyev nodeir", sinf: "8B" },
+      { ism: "boxtiyorov nigina", sinf: "8B" },
+      { ism: "ergashova asal", sinf: "8B" },
+      { ism: "fayzullayeva sevinch", sinf: "8B" },
+      { ism: "jumaboyeva feruza", sinf: "8B" },
+      { ism: "jumanyazova oltinoy", sinf: "8B" },
+      { ism: "ikromova mastona", sinf: "8B" },
+      { ism: "ikromova jayrona", sinf: "8B" },
+      { ism: "ikromov bunyod", sinf: "8B" },
+      { ism: "maqsudov shohjahon", sinf: "8B" },
+      { ism: "rajaboyeva shabnam ", sinf: "8B" },
+      { ism: "ruzmetova saboxat", sinf: "8B" },
+      { ism: "sailxonov sulton", sinf: "8B" },
+      { ism: "zokirjanova durdona", sinf: "8B" },
+      { ism: "o'rinboyev madadbek", sinf: "8B" },
+      { ism: "saprboyev shpxjahon", sinf: "8B" },
+      { ism: "ro'zmetoova sabina", sinf: "8B" },
+
+      { ism: "abdullayev abdurashid", sinf: "9A" },
+      { ism: "abdullayev isobek", sinf: "9A" },
+      { ism: "Bagandikov bagadik", sinf: "9A" },
+      { ism: "davletov umidjan ", sinf: "9A" },
+      { ism: "G'ayratova rushona", sinf: "9A" },
+      { ism: "kuramboyev gulsevar", sinf: "9A" },
+      { ism: "Ollayarova Asalxon", sinf: "9A" },
+      { ism: "qilichova sarvinoz", sinf: "9A" },
+      { ism: "raximova charos", sinf: "9A" },
+      { ism: "ro'zimova nozima", sinf: "9A" },
+      { ism: "saparboyev orifjon", sinf: "9A" },
+      { ism: "saparboyev bunyod", sinf: "9A" },
+      { ism: "saparboyeva gulchehra", sinf: "9A" },
+      { ism: "sobirova gulasal", sinf: "9A" },
+      { ism: "umarov baxrullo", sinf: "9A" },
+      { ism: "xaitbayeva sarvinoz", sinf: "9A" },
+      { ism: "xamrayeva kumush", sinf: "9A" },
+      { ism: "xujanyazov axmed", sinf: "9A" },
+      { ism: "xudarganov atabek", sinf: "9A" },
+      { ism: "yusufboyev shoxjahon", sinf: "9A" },
+      { ism: "zerifboyeva ruxshona", sinf: "9A" },
+      { ism: "qilichova mexriniso", sinf: "9A" },
+      { ism: "komilov abror", sinf: "9A" },
+
+      { ism: "aminov atojon", sinf: "10A" },
+      { ism: "ashirboyeva maftuna", sinf: "10A" },
+      { ism: "bobojonov og'abek", sinf: "10A" },
+      { ism: "baltayeva dinara", sinf: "10A" },
+      { ism: "durumbayeva dilnura", sinf: "10A" },
+      { ism: "durumboyeva muxlisa", sinf: "10A" },
+      { ism: "erkinov atahon", sinf: "10A" },
+      { ism: "iskandarova dinara", sinf: "10A" },
+      { ism: "jumanyazova rayhona", sinf: "10A" },
+      { ism: "karimboyev farux", sinf: "10A" },
+      { ism: "komilova malika", sinf: "10A" },
+      { ism: "masharipov masharip ", sinf: "10A" },
+      { ism: "mirzayev yusufboy ", sinf: "10A" },
+      { ism: "Olloyorova caros", sinf: "10A" },
+      { ism: "rajabboyeva marjona", sinf: "10A" },
+      { ism: "rajaboyeva charos", sinf: "10A" },
+      { ism: "rajabova mushtari", sinf: "10A" },
+      { ism: "ravshanova sabrina", sinf: "10A" },
+      { ism: "rahimov sherzod", sinf: "10A" },
+      { ism: "saidnazarova sayyora", sinf: "10A" },
+      { ism: "satorberdiyva ogiljon", sinf: "10A" },
+      { ism: "sobirova sevich", sinf: "10A" },
+      { ism: "hudargamova shohista", sinf: "10A" },
+      { ism: "g'oyibov farux", sinf: "10A" },
+      { ism: "g'oyipov bexruz ", sinf: "10A" },
+
+      { ism: "Doʻrumbayev Musobek", sinf: "11A" },
+      { ism: "g'ofurova Iroda", sinf: "11A" },
+      { ism: "Saparbaeva Ruxsora", sinf: "11A" },
+      { ism: "Botirova Zulola", sinf: "11A" },
+      { ism: "jangirov quvonchbek", sinf: "11A" },
+      { ism: "bobojanova rahima", sinf: "11A" },
+      { ism: "raxmatova nilufar", sinf: "11A" },
+      { ism: "to'rayeva nozima", sinf: "11A" },
+      { ism: "tillayeva aziza", sinf: "11A" },
+      { ism: "samandarova ruxshona", sinf: "11A" },
+      { ism: "ramboyev laziz", sinf: "11A" },
+      { ism: "qodirberdieva safiya", sinf: "11A" },
+      { ism: "qilichova zebiniso", sinf: "11A" },
+      { ism: "qilichova habiba", sinf: "11A" },
+      { ism: "masharipof sirojbek ", sinf: "11A" },
+      { ism: "jumanyazova feruza", sinf: "11A" },
+      { ism: "egamberdieva munira", sinf: "11A" },
+      { ism: "abdullayeva sabrina", sinf: "11A" },
+      { ism: "qadamboyeva gulruhsor", sinf: "11A" },
+      { ism: "qilichova foizlbek", sinf: "11A" },
+      { ism: "otohonova gulbahor", sinf: "11A" },
+      { ism: "artiqova surayyo ", sinf: "11A" },
+
+      { ism: "allayarov oybek ", sinf: "9B" },
+      { ism: "durumboyev oybek", sinf: "9B" },
+      { ism: "mirzoyeva feride", sinf: "9B" },
+      { ism: "jabborov johongir", sinf: "9B" },
+      { ism: "sobirov sobirjon", sinf: "9B" },
+      { ism: "ibragimova nozima ", sinf: "9B" },
+      { ism: "egamerdiyeva feruza", sinf: "9B" },
+      { ism: "olmboyeva nilfar", sinf: "9B" },
+      { ism: "G'oyipov aziz", sinf: "9B" },
+      { ism: "otohonova muxabbat", sinf: "9B" },
+      { ism: "karimboyeva dilnura", sinf: "9B" },
+      { ism: "ravshanbekov husanboy", sinf: "9B" },
+      { ism: "ravshanbekov hasanboy", sinf: "9B" },
+      { ism: "rahimboyeva shahzoda", sinf: "9B" },
+      { ism: "roizmova dilnura", sinf: "9B" },
+      { ism: "Xudoyerganov sardor", sinf: "9B" },
+      { ism: "yarashov bunyodbek", sinf: "9B" },
+
+    ];
+
+    if (!localStorage.getItem('oquvchilar') || JSON.parse(localStorage.getItem('oquvchilar')).length === 0) {
+      localStorage.setItem('oquvchilar', JSON.stringify(dastlabkiOquvchilar));
+      console.log("Birinchi marta barcha o'quvchilar yuklandi!");
+    }
+
+    let tanlanganSinf = null;
+
+    document.querySelectorAll('[data-sinf]').forEach(btn => {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('[data-sinf]').forEach(b => b.style.backgroundColor = 'blue');
+        this.style.backgroundColor = 'green';
+        tanlanganSinf = this.getAttribute('data-sinf');
+      });
+    });
+
+    document.getElementById('ismInput').addEventListener('keyup', function (e) {
+      if (e.key === 'Enter' && this.value.trim() !== '' && tanlanganSinf) {
+        const ism = this.value.trim().toUpperCase();
+        let baza = JSON.parse(localStorage.getItem('oquvchilar'));
+
+        if (baza.some(item => item.ism === ism && item.sinf === tanlanganSinf)) {
+          alert("Bu o'quvchi allaqachon bor!");
+          return;
+        }
+
+      baza.push({
+  id: Date.now(),   // <<< QO‘SHILDI
+  ism: ism,
+  sinf: tanlanganSinf
+});
+
+        localStorage.setItem('oquvchilar', JSON.stringify(baza));
+
+        this.value = '';
+        document.querySelectorAll('[data-sinf]').forEach(b => b.style.backgroundColor = '');
+        tanlanganSinf = null;
+        alert(ism + " qo'shildi!");
+      }
+    });
+
+    window.ochirish = function (ism, sinf) {
+      if (confirm(`${ism} (${sinf}) ni ro'yxatdan o'chirishni xohlaysizmi?`)) {
+        let baza = JSON.parse(localStorage.getItem('oquvchilar'));
+        baza = baza.filter(item => !(item.ism === ism && item.sinf === sinf));
+        localStorage.setItem('oquvchilar', JSON.stringify(baza));
+        alert(ism + " o'chirildi!");
+      }
+    };
+
+    window.reset = function () {
+      if (confirm("Barcha ma'lumotlar o'chib, kod ichidagi ro'yxat qayta yuklanadi. Davom etasizmi?")) {
+        localStorage.removeItem('oquvchilar');
+        location.reload();
+      }
+    };
+    console.log("%cO'quvchilarni o'chirish uchun: ochirish('ISM FAMILYA', 'SINF')", "color: red; font-size: 16px;");
+    console.log("%cHammasini tiklash uchun: reset()", "color: green; font-size: 16px;");
+  </script>
+</body>
+
+</html>
